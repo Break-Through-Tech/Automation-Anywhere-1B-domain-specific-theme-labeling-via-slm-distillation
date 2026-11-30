@@ -1,0 +1,22 @@
+{
+  "unique_candidates": 1150,
+  "ratings_per_unique_candidate": 1,
+  "blinded": true,
+  "reference_free": true,
+  "requested_model": "claude-haiku-4-5",
+  "resolved_models": [
+    "claude-haiku-4-5-20251001"
+  ],
+  "dimensions": [
+    "faithfulness",
+    "relevance",
+    "specificity"
+  ],
+  "identical_input_label_scores_reused": true,
+  "raw_rows": 5500,
+  "temperature": 0,
+  "usage": {
+    "input_tokens": 576477,
+    "output_tokens": 112862
+  }
+}

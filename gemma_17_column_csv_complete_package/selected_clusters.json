@@ -1,0 +1,2902 @@
+[
+  {
+    "cluster_id": "N001",
+    "source_cluster_id": 0,
+    "source_cluster_size": 96,
+    "tickets": [
+      "where can I see what delivery methods I have?",
+      "what do I have to do to see what delivery methods I have?",
+      "help to see what delivery methods are available",
+      "I need help seeing what methods for delivery I have",
+      "how could I check what methods for delivery I can choose?",
+      "can I check what delivery methods I can choose?",
+      "I need to check what damn delivery methods are available",
+      "want assistance seeing what methods for delivery I have",
+      "I want help checking what methods for delivery are there",
+      "I have got to check what delivery methods are there"
+    ],
+    "dataset_row_indices": [
+      12476,
+      12862,
+      11908,
+      12329,
+      12030,
+      12711,
+      12350,
+      12623,
+      12839,
+      12509
+    ]
+  },
+  {
+    "cluster_id": "N002",
+    "source_cluster_id": 1,
+    "source_cluster_size": 23,
+    "tickets": [
+      "I don't use the gold account, can I remove it?",
+      "I don't use my gold account, I want assistance removing it",
+      "delete gold acvount",
+      "I never make use of the gold account, help me deleting it",
+      "I want assistance deleting a gold account",
+      "I don't know what to do to delete my gold account",
+      "delete gold account",
+      "i no lomger need my damn gold account can uhelp me delete it",
+      "remove gold account",
+      "I never use the damn gold account, can I delete it?"
+    ],
+    "dataset_row_indices": [
+      11262,
+      11448,
+      11463,
+      11482,
+      11380,
+      11898,
+      11135,
+      11815,
+      11545,
+      11291
+    ]
+  },
+  {
+    "cluster_id": "N003",
+    "source_cluster_id": 3,
+    "source_cluster_size": 13,
+    "tickets": [
+      "where can I get information about a gold account removal?",
+      "where can i find information about a gold account deletion",
+      "how can I get information about a gold account deletion?",
+      "how can I get information about gold account deletions?",
+      "I want information about the deletion of a gold account",
+      "i want information about the deletion of my gold accounnt",
+      "how can i get information about my gold account removal",
+      "I am trying to find information about a gold account removal",
+      "would you give me information about my gold account removal?",
+      "find information about the removal of a gold account"
+    ],
+    "dataset_row_indices": [
+      11263,
+      10931,
+      10956,
+      11515,
+      11844,
+      11889,
+      10976,
+      11364,
+      11764,
+      11026
+    ]
+  },
+  {
+    "cluster_id": "N004",
+    "source_cluster_id": 6,
+    "source_cluster_size": 45,
+    "tickets": [
+      "I need assistance to check what shipment options are there",
+      "assistance seeing what shipment options are available",
+      "can you help me to see what shipment options I have?",
+      "I have to check what shipment options I can choose",
+      "assistance checking what shipment options you offer",
+      "need to see the shipment options help me",
+      "I need help checking what shipment options you offer",
+      "I want help to see the shipment options",
+      "i have to see the shipment options can i get some help",
+      "help to check what shipment options are there"
+    ],
+    "dataset_row_indices": [
+      12403,
+      12724,
+      12574,
+      12345,
+      12357,
+      12456,
+      12867,
+      12440,
+      12749,
+      12299
+    ]
+  },
+  {
+    "cluster_id": "N005",
+    "source_cluster_id": 8,
+    "source_cluster_size": 79,
+    "tickets": [
+      "I don't know how I can check what shipping options you offer",
+      "I want assistance to see what shipping options are available",
+      "I have to see what shipping options I have, can you help me?",
+      "I try to see what shipping options I have",
+      "I have to check the shipping options, will you help me?",
+      "help me see the options for shipping",
+      "i have got to see the shipping options help me",
+      "I want to see what shipping options I can choose, help me",
+      "I have to see the shipping options, I need help",
+      "how to see what shipping options I have?"
+    ],
+    "dataset_row_indices": [
+      12837,
+      12027,
+      12640,
+      12409,
+      12890,
+      12308,
+      12259,
+      12048,
+      12638,
+      12670
+    ]
+  },
+  {
+    "cluster_id": "N006",
+    "source_cluster_id": 9,
+    "source_cluster_size": 37,
+    "tickets": [
+      "can you show me how soon can I expect the shipment?",
+      "i have to see how soon can i expect the shipmrnt i need help",
+      "help to check how soon can I expect my shipment",
+      "can I see how soon can I expect the shipment?",
+      "help me checking how soon can I expewct the damn shipment",
+      "I am trying to see how soon can I expect the shipment",
+      "show me how soon can I expect my shipment",
+      "want help checking how soon can i expect my shipment",
+      "help me to see how soon can I expect the shipment",
+      "I want help seeing how soon can I expect my shipment"
+    ],
+    "dataset_row_indices": [
+      13349,
+      13825,
+      13693,
+      13804,
+      13343,
+      13167,
+      13371,
+      13146,
+      13189,
+      13689
+    ]
+  },
+  {
+    "cluster_id": "N007",
+    "source_cluster_id": 11,
+    "source_cluster_size": 68,
+    "tickets": [
+      "assistance seeing the methods for shipping",
+      "can you help me to check the methods for shipping?",
+      "I don't know what to do to see the methods for shipping",
+      "I want help checking the methods for shipping",
+      "I want help to check what shipping methods are there",
+      "how to see the shipping methods",
+      "show me what shipping methods I have",
+      "how do I see what shipping methods you offer?",
+      "I don't know how to see the shipping methods",
+      "I need help to see what shipping methods I have"
+    ],
+    "dataset_row_indices": [
+      12233,
+      12181,
+      12146,
+      12324,
+      12864,
+      12074,
+      12080,
+      12156,
+      12588,
+      12766
+    ]
+  },
+  {
+    "cluster_id": "N008",
+    "source_cluster_id": 13,
+    "source_cluster_size": 21,
+    "tickets": [
+      "can ya help me contacting an operator",
+      "I try to contact a fucking operator",
+      "I wanty to contact an operator",
+      "want assistance contacting an operator",
+      "could I contact an operator?",
+      "can ya help me contact an operator",
+      "help me to contact an operator",
+      "help me to contact an ooperator",
+      "I want to contact an operator",
+      "how can i contact a operator"
+    ],
+    "dataset_row_indices": [
+      9862,
+      9595,
+      9887,
+      9678,
+      9769,
+      9328,
+      9014,
+      9812,
+      9318,
+      9587
+    ]
+  },
+  {
+    "cluster_id": "N009",
+    "source_cluster_id": 14,
+    "source_cluster_size": 25,
+    "tickets": [
+      "I have got to check how soon can I expect my package",
+      "I call to check how soon can I expect my package",
+      "can I check  how soon can I expect my package?",
+      "I need assistance to check how soon can I expect my package",
+      "where do I check how soon can I expect my package?",
+      "can you help me to check how soon can I expect the package?",
+      "need to check how soon can i ezpect my package",
+      "i need assistance checking how soon can i expect my package",
+      "where can i check how soon can i expect the package",
+      "need help seeing how soon can i expect my package"
+    ],
+    "dataset_row_indices": [
+      13443,
+      13310,
+      13820,
+      13659,
+      12962,
+      13258,
+      13428,
+      13142,
+      13446,
+      13136
+    ]
+  },
+  {
+    "cluster_id": "N010",
+    "source_cluster_id": 17,
+    "source_cluster_size": 15,
+    "tickets": [
+      "hjow to use the gold profile?",
+      "how to use the gold profile?",
+      "how do i use the gold profile",
+      "wanna use  the gold profile i need help",
+      "wanna use the gold profile how can i do it",
+      "help using the gold profile",
+      "i want help to use the gold profile",
+      "can you help me to use the gold profile?",
+      "how could I use the gold profile?",
+      "I have got to use the gold profile, I need assistance"
+    ],
+    "dataset_row_indices": [
+      23954,
+      23967,
+      24137,
+      23922,
+      24528,
+      24237,
+      24655,
+      24316,
+      24026,
+      23975
+    ]
+  },
+  {
+    "cluster_id": "N011",
+    "source_cluster_id": 21,
+    "source_cluster_size": 35,
+    "tickets": [
+      "i try to check how soon can i expect the product",
+      "I want assistance checking how soon can I expect the product",
+      "I need to see how soon can I expect my product",
+      "I want help to check how soon can I expect my product",
+      "need to check how soon can i expect my product",
+      "can you help me see how soon can I expect the product?",
+      "assistance to see how soon can I expect my product",
+      "help me checking how soon can I expect my product",
+      "I want help to see how soon can I expect my product",
+      "help checking how soon can I expect the product"
+    ],
+    "dataset_row_indices": [
+      12947,
+      13539,
+      13366,
+      12979,
+      13000,
+      12971,
+      13803,
+      13318,
+      13504,
+      13074
+    ]
+  },
+  {
+    "cluster_id": "N012",
+    "source_cluster_id": 22,
+    "source_cluster_size": 35,
+    "tickets": [
+      "i dont know how i can ese how soon can i expect the order",
+      "i need assstance to check how soon can i expect the order",
+      "i want help checking how soon can i expect the order",
+      "want help to chck how soon can i expect my order",
+      "I need to see how soon can I expect my order, help me",
+      "help to see how soon can I expect my order",
+      "wana check how soon can i expect my order i need help",
+      "can you help me seeing how soon can I expect my order?",
+      "i have got to check how soon can i expect the order",
+      "I have got to check how soon can I expect my order, help me"
+    ],
+    "dataset_row_indices": [
+      13237,
+      13220,
+      13213,
+      13210,
+      13433,
+      13288,
+      13241,
+      12955,
+      13267,
+      13672
+    ]
+  },
+  {
+    "cluster_id": "N013",
+    "source_cluster_id": 25,
+    "source_cluster_size": 23,
+    "tickets": [
+      "what do i need to do to reset my profile pwd",
+      "I need help to reset the pwd of my user account",
+      "I don't know how to reset the pwd of my user profile",
+      "i have to reset my user account pwd how cn i do it",
+      "i need help to reset the pwd of m account",
+      "help me reset my user pwd",
+      "help me to reset my profile pwd",
+      "I do not know what I have to do to reset my profile pwd",
+      "can you help me resetting the pwd of my user?",
+      "what do i have to do to reset the pwd of my user"
+    ],
+    "dataset_row_indices": [
+      19944,
+      20763,
+      20005,
+      20298,
+      20603,
+      20245,
+      20064,
+      20568,
+      20037,
+      19975
+    ]
+  },
+  {
+    "cluster_id": "N014",
+    "source_cluster_id": 28,
+    "source_cluster_size": 53,
+    "tickets": [
+      "i cant recover the key of my user profile",
+      "assistance to recover the key of my user profile",
+      "I want help to recover my damn user profile key",
+      "i do not know what to do to retrieve my profile access key",
+      "I have lost my profile access key, where can I recover it?",
+      "I try to retrieve my profile access key",
+      "I don't know how I could recover my user profile access key",
+      "I forgot my profile access key, help to recover it",
+      "i want help recovering the access key of my profile",
+      "I am trying to restore my user profile key"
+    ],
+    "dataset_row_indices": [
+      20013,
+      20000,
+      20315,
+      20273,
+      20243,
+      20563,
+      19989,
+      20680,
+      20587,
+      20299
+    ]
+  },
+  {
+    "cluster_id": "N015",
+    "source_cluster_id": 29,
+    "source_cluster_size": 26,
+    "tickets": [
+      "I have got to use the standard profile, help me",
+      "i have got to use the standard profile",
+      "I want to use the standard profile, I need help",
+      "i need help to use the standard profile",
+      "help me using the standard profile",
+      "help me to use the standard profile",
+      "i nee assistance to use the standard profile",
+      "want help to use the standard profile",
+      "help to use the standard profile",
+      "help using the standard profile"
+    ],
+    "dataset_row_indices": [
+      24391,
+      24318,
+      24617,
+      24493,
+      24642,
+      24141,
+      24350,
+      24061,
+      23970,
+      24383
+    ]
+  },
+  {
+    "cluster_id": "N016",
+    "source_cluster_id": 34,
+    "source_cluster_size": 17,
+    "tickets": [
+      "I'm looking for information about lost passwords",
+      "where can I get information about my forgotten password?",
+      "I am looking for information about my password reset",
+      "I am trying to find information about my password recovery",
+      "i have a probelm with the password retrieval",
+      "I want information about my lost password",
+      "find information about a lost password",
+      "hve a question about the password recovery",
+      "password recovery",
+      "I have a question about a password recovery"
+    ],
+    "dataset_row_indices": [
+      20597,
+      20682,
+      20036,
+      20839,
+      20322,
+      20034,
+      20600,
+      20720,
+      20455,
+      20725
+    ]
+  },
+  {
+    "cluster_id": "N017",
+    "source_cluster_id": 36,
+    "source_cluster_size": 35,
+    "tickets": [
+      "i dont know what i need to do to correct the personal info",
+      "i need assistance to change my personal information",
+      "I need to edit my personal information, will you help me?",
+      "wanna modify the fucking personal info could uhelp me",
+      "i have to edit my personal info",
+      "I have to edit my personal information, could you help me?",
+      "editing personal information",
+      "assistance to change the personal details",
+      "i have got to edit my personal information can uhelp me",
+      "i try to change my personal info"
+    ],
+    "dataset_row_indices": [
+      14347,
+      14847,
+      14617,
+      14683,
+      13900,
+      14114,
+      14731,
+      14407,
+      14822,
+      14524
+    ]
+  },
+  {
+    "cluster_id": "N018",
+    "source_cluster_id": 39,
+    "source_cluster_size": 26,
+    "tickets": [
+      "I lost my user PIN code, assistance restoring it",
+      "how do I restore the PIN code of my user account?",
+      "I need help to retrieve my user PIN code",
+      "I cannot retrieve my user account PIN code",
+      "can youhelp me recover the PIN code of my user account?",
+      "I do not know how to recover the PIN code of my user account",
+      "I forgot my user account PIN code, help me recover it",
+      "I don't know how to retrieve my goddamn user PIN code",
+      "I don't know what to do to retrieve the PIN code of my user",
+      "how to retrieve the PIN code of myuser?"
+    ],
+    "dataset_row_indices": [
+      19997,
+      20637,
+      19907,
+      20780,
+      20440,
+      20220,
+      20711,
+      20127,
+      19973,
+      20743
+    ]
+  },
+  {
+    "cluster_id": "N019",
+    "source_cluster_id": 41,
+    "source_cluster_size": 46,
+    "tickets": [
+      "assistance to recover my acconut key",
+      "help me retrieve the key of my account",
+      "I need assistance recovering my account access key",
+      "I can't remember my bloody access key, can I restore it?",
+      "I forgot the bloody key of my account, where to retrieve it?",
+      "I cannot retrieve my account key",
+      "assistance to retrieve the key of my account",
+      "what do I have to do to recover my account access key?",
+      "i need help to recover my account access key",
+      "I don't know what to do to recover my account key"
+    ],
+    "dataset_row_indices": [
+      20423,
+      20310,
+      20085,
+      20823,
+      20124,
+      20025,
+      20382,
+      19896,
+      19930,
+      20253
+    ]
+  },
+  {
+    "cluster_id": "N020",
+    "source_cluster_id": 43,
+    "source_cluster_size": 39,
+    "tickets": [
+      "I try to see how soon can I expect the parcel",
+      "I try to see how soon can I expect my parcel",
+      "help me seeing how soon can I expect my parcel",
+      "I want help checking how soon can I expect the parcel",
+      "assistance to check how soon can I expect my parcel",
+      "help me to check how soon can I expect the parcel",
+      "can you help me to check how soon can I expect the parcel?",
+      "I am trying to check how soon can I expct my parcel",
+      "I want help seeing how soon can I expect the parcel",
+      "I want to see how soon can I expect my parcel, how to do it?"
+    ],
+    "dataset_row_indices": [
+      12994,
+      13694,
+      13204,
+      13754,
+      12963,
+      13274,
+      13707,
+      13208,
+      13698,
+      13534
+    ]
+  },
+  {
+    "cluster_id": "N021",
+    "source_cluster_id": 45,
+    "source_cluster_size": 20,
+    "tickets": [
+      "I am trying to recover the pass of my profile",
+      "someone stole my user pass i want assistance to recover it",
+      "i have got to retrieve the pass of my user prodile",
+      "I don't know how to retrieve the pass of ym account",
+      "I need to retrieve the pass of my user account",
+      "I do not know what I need to do to retrieve my user pass",
+      "can ya help me recovering my userprofile pass",
+      "need to restore my user profile pass",
+      "i want help retrieving the pass of my profile",
+      "is it possible to retrieve the pass of my user profile?"
+    ],
+    "dataset_row_indices": [
+      20668,
+      20360,
+      20313,
+      20522,
+      19929,
+      20572,
+      20100,
+      20286,
+      20816,
+      20810
+    ]
+  },
+  {
+    "cluster_id": "N022",
+    "source_cluster_id": 47,
+    "source_cluster_size": 13,
+    "tickets": [
+      "assistance seeing how long it takes for my parcel to arrive",
+      "need to check how long it takes for the parcel to arrive",
+      "how to check how long it takes for the parcel to arrive?",
+      "I need to see how long it takes for my parcel to arrive",
+      "help me check how long it takes for the parcel to arrive",
+      "how do I see how long it takes for my damn parcel to arrive?",
+      "how could I check how long it takes for my parcel to arrive?",
+      "I try to check how long it takes for the parcel to arrive",
+      "will you show me how long it takes for the parcel to arrive?",
+      "wanna see how long it usually takex for my parcel to arrive"
+    ],
+    "dataset_row_indices": [
+      13046,
+      13571,
+      13788,
+      13315,
+      12923,
+      13609,
+      13628,
+      13045,
+      13826,
+      13304
+    ]
+  },
+  {
+    "cluster_id": "N023",
+    "source_cluster_id": 50,
+    "source_cluster_size": 14,
+    "tickets": [
+      "i want information about the termination of my pro account",
+      "problems with pro account terminations",
+      "I need information about the termination of my pro account",
+      "give me informatipn about the termination of a pro account",
+      "i have a question about the termination of a pro account",
+      "information about the termination of my pro account",
+      "I need information about the termination of a pro account",
+      "problem with the termination of my pro account",
+      "how can I get infomation about my pro account cancellation?",
+      "information about the cancellation of a pro account"
+    ],
+    "dataset_row_indices": [
+      11478,
+      11355,
+      11320,
+      11023,
+      11784,
+      11426,
+      11547,
+      11587,
+      11719,
+      11270
+    ]
+  },
+  {
+    "cluster_id": "N024",
+    "source_cluster_id": 52,
+    "source_cluster_size": 13,
+    "tickets": [
+      "help me seeing what hours customer service available is",
+      "need help to check what hours customer service available is",
+      "help checking what hours customer service available is",
+      "I need help seeing what hours customer service available is",
+      "I need help to see what hours customer service available is",
+      "how can i see what hours customer service available is",
+      "I am trying to see what hours customer service available is",
+      "where to check what hours customer service available is?",
+      "see what hours customer service available is",
+      "I try to see what hours customer service aailable is"
+    ],
+    "dataset_row_indices": [
+      8717,
+      8115,
+      8896,
+      8061,
+      8637,
+      7989,
+      8779,
+      8732,
+      8847,
+      7916
+    ]
+  },
+  {
+    "cluster_id": "N025",
+    "source_cluster_id": 53,
+    "source_cluster_size": 16,
+    "tickets": [
+      "I have got to use the pro profile, how can I do it?",
+      "I want to use the pro profile, can I get some help?",
+      "assistance using the pro profile",
+      "help me to use the pro profile",
+      "I have got to use the damn pro profile, could you help me?",
+      "how could I use the pro profile?",
+      "how to use the pro profile",
+      "help me using the pro profile",
+      "can you help me use the pro profile?",
+      "how do I use the pro profile?"
+    ],
+    "dataset_row_indices": [
+      24159,
+      24703,
+      24558,
+      24481,
+      24419,
+      24656,
+      24170,
+      24862,
+      24231,
+      24839
+    ]
+  },
+  {
+    "cluster_id": "N026",
+    "source_cluster_id": 54,
+    "source_cluster_size": 26,
+    "tickets": [
+      "I can't remembner my pass, can you help me to retrieve it?",
+      "i have lost my pass what do i need to do to recover it",
+      "i awnt help restoring my pass",
+      "where do I restore my pass?",
+      "i dont know what to do to restore the pass of my account",
+      "question about a pass recovery",
+      "need to restore the pass of my user account",
+      "i do not know how to recover my account pass",
+      "watn assistance recovering my account pass",
+      "how do i restore my account passwodr"
+    ],
+    "dataset_row_indices": [
+      20688,
+      20674,
+      19924,
+      20275,
+      20012,
+      19909,
+      20406,
+      19963,
+      19993,
+      20301
+    ]
+  },
+  {
+    "cluster_id": "N027",
+    "source_cluster_id": 55,
+    "source_cluster_size": 24,
+    "tickets": [
+      "want help to reset my user pass",
+      "problems with my pass reset",
+      "i need help to reset the pass of my account",
+      "can I reset m user pass?",
+      "where to reset my fucking account pass ?",
+      "i want help resetting my user pass",
+      "I am oloking for information about the pass reset",
+      "I forgot the fucking pass of my account, I need to reset it",
+      "question about the passowrd reset",
+      "I don't know what I have to do to reset my pass"
+    ],
+    "dataset_row_indices": [
+      20854,
+      20223,
+      20326,
+      20346,
+      20835,
+      20800,
+      20128,
+      20040,
+      19995,
+      20700
+    ]
+  },
+  {
+    "cluster_id": "N028",
+    "source_cluster_id": 59,
+    "source_cluster_size": 18,
+    "tickets": [
+      "I do not knw what to do to cancel my pro account",
+      "i dont know what i need to do to cancel a pro account",
+      "I don't know what I haqve to do to close a pro account",
+      "I want help closing my pro account",
+      "I do not know what I need to do to close a pro account",
+      "close pro account",
+      "closing pro account",
+      "i have to close my pro account",
+      "I don't know what I have to do to close my pro account",
+      "canceling pro account"
+    ],
+    "dataset_row_indices": [
+      11151,
+      11829,
+      11284,
+      11746,
+      11011,
+      11556,
+      11598,
+      11052,
+      11328,
+      11583
+    ]
+  },
+  {
+    "cluster_id": "N029",
+    "source_cluster_id": 60,
+    "source_cluster_size": 10,
+    "tickets": [
+      "help me see at what time customer support available is",
+      "help to see at what time customer support available is",
+      "how to see at what time customer support available is?",
+      "I'm trying to see at what time customer support available is",
+      "needs help to see at what time customer support available is",
+      "I want to check at what time customer support available is",
+      "help to check at what time customer support available is",
+      "help me to see at what time customer support available is",
+      "i have got to see at what time customer support available is",
+      "how do i see at what time customer support availabl is"
+    ],
+    "dataset_row_indices": [
+      8284,
+      7996,
+      7993,
+      8769,
+      8821,
+      8164,
+      8294,
+      7969,
+      8355,
+      8765
+    ]
+  },
+  {
+    "cluster_id": "N030",
+    "source_cluster_id": 63,
+    "source_cluster_size": 16,
+    "tickets": [
+      "I want assistance to reset the PIN of my user",
+      "I do not know what I have to do to reset my user PIN code",
+      "I do not know how to reset my goddamn user account PIN code",
+      "I can't reset my user PIN",
+      "how do I reset the PIN of my user?",
+      "I do not know what I need too do to reset my user PIN",
+      "I don't know how I can reset my user PIN code",
+      "I have lost my user account PIN, I need help resetting it",
+      "help resetting the PIN code of my user",
+      "reset the PIN code of my user"
+    ],
+    "dataset_row_indices": [
+      20574,
+      19925,
+      20257,
+      20592,
+      20276,
+      20602,
+      20152,
+      20513,
+      20526,
+      20776
+    ]
+  },
+  {
+    "cluster_id": "N031",
+    "source_cluster_id": 66,
+    "source_cluster_size": 14,
+    "tickets": [
+      "canyou help me reset the access key of my user account?",
+      "is it possible to reset my user account access key?",
+      "I want to reset the bloody key of my user, will you help me?",
+      "where do I reset my user account key?",
+      "is it possible to reset my user account key?",
+      "help me reset my user access key",
+      "can you help me resetting my user account key?",
+      "assistance resetting the key of my user account",
+      "I need assistance resetting the key of my user account",
+      "I cannot remember my user key, I want to reset it"
+    ],
+    "dataset_row_indices": [
+      20473,
+      19901,
+      20350,
+      20509,
+      20094,
+      20432,
+      20053,
+      20314,
+      20719,
+      20259
+    ]
+  },
+  {
+    "cluster_id": "N032",
+    "source_cluster_id": 67,
+    "source_cluster_size": 29,
+    "tickets": [
+      "assistance to create a standard account",
+      "help with creating my standard account",
+      "want assistance to create an standard account",
+      "need to create a standard account",
+      "create standard account",
+      "creating standard account",
+      "have problems with creating my standard account",
+      "find inormation about creating standard accounts",
+      "i do not know how i can create a standard account",
+      "I don't know what to do to create a standard account"
+    ],
+    "dataset_row_indices": [
+      10303,
+      10407,
+      10308,
+      10426,
+      10583,
+      10698,
+      9987,
+      10614,
+      10845,
+      10025
+    ]
+  },
+  {
+    "cluster_id": "N033",
+    "source_cluster_id": 74,
+    "source_cluster_size": 23,
+    "tickets": [
+      "is it possible to see how soon can i expect my delivery",
+      "can you help me to see how soon can I expect the delivery?",
+      "I want to see how soon can I expect my delivery, help me",
+      "I have to see how soon can I expect the delivery, help me",
+      "were do i check how soon can i expect my damn delivery",
+      "i have got to see how soon can i expect my delivery",
+      "want assistance checking how soon can i expect the delivery",
+      "I am calling to see how soon can I expect my damn delivery",
+      "i need assistance seeing how soon can i expect the delivery",
+      "can i check how soon can i expect my delivery"
+    ],
+    "dataset_row_indices": [
+      13277,
+      13409,
+      13573,
+      13755,
+      13328,
+      13225,
+      13390,
+      13778,
+      12983,
+      13203
+    ]
+  },
+  {
+    "cluster_id": "N034",
+    "source_cluster_id": 76,
+    "source_cluster_size": 11,
+    "tickets": [
+      "I am looking for information about a pro account removal",
+      "where can I find information about my pro account removal?",
+      "give me information about the deletion of a pro account",
+      "how could i find infrmation about pro account removals",
+      "I am looking for information about my pro account deletion",
+      "where can i fiond information about a pro account removal",
+      "information about the removal of a pro account",
+      "how can i get information about  my pro account deletion",
+      "how could I get information about a pro account deletion?",
+      "find information about the removal of my pro account"
+    ],
+    "dataset_row_indices": [
+      11316,
+      11853,
+      11159,
+      11122,
+      11410,
+      11096,
+      11031,
+      11093,
+      11370,
+      11606
+    ]
+  },
+  {
+    "cluster_id": "N035",
+    "source_cluster_id": 78,
+    "source_cluster_size": 35,
+    "tickets": [
+      "assistance opening user account",
+      "I can't open a user , want help reporting a signup problem",
+      "i cant open a user i wanna report signup issues",
+      "i cant open a user profile where do i report sign-u errors",
+      "I cannot open a user, I have to inform of a signup issue",
+      "I cannot open a user, help informing of sign-up problems",
+      "I cannot open a profile, can I report bloody signup errors?",
+      "I can't open a profile, I want to report signup problems",
+      "I cannot open a user, how do I inform of signup problems?",
+      "I can't open a profile, I need help to report sign-up errors"
+    ],
+    "dataset_row_indices": [
+      21679,
+      21541,
+      20960,
+      20935,
+      21626,
+      21813,
+      21182,
+      21073,
+      21725,
+      21758
+    ]
+  },
+  {
+    "cluster_id": "N036",
+    "source_cluster_id": 85,
+    "source_cluster_size": 46,
+    "tickets": [
+      "where to see at what time I can call customer support?",
+      "where do I see at what time I can contact customer support?",
+      "I try to see at what time I can reach customer support",
+      "where can I see at what time I can reach customer support?",
+      "help me checking at what time i can reach customer support",
+      "where do i see at what time i can reach customer support",
+      "check at what time I can call customer support",
+      "I have to check at what time I can reach customer support",
+      "I try to check at what time I can reach customer support",
+      "want help to see at what time i can call customer support"
+    ],
+    "dataset_row_indices": [
+      8796,
+      8789,
+      8818,
+      8196,
+      8849,
+      8611,
+      8615,
+      8251,
+      8882,
+      8042
+    ]
+  },
+  {
+    "cluster_id": "N037",
+    "source_cluster_id": 88,
+    "source_cluster_size": 16,
+    "tickets": [
+      "you aren't helpful at all, assistance to talk to somebody",
+      "you aren't helpful at all, help me speaking to a person",
+      "you are not helpful at all, I have got to talk to someone",
+      "you aren't helpful at all, contact somebody",
+      "you are not helpful at all, help me contacting somebody",
+      "you are not helpful at all, can you direct to me a person?",
+      "you are not helpful at all, help me to chat with somebody",
+      "you aren't helpful at all, can I contact somebody?",
+      "you are not helpful, can I speak with a person?",
+      "you aren't helpful at all, how could I contact someone?"
+    ],
+    "dataset_row_indices": [
+      9772,
+      9389,
+      9732,
+      9076,
+      9539,
+      8994,
+      9382,
+      9284,
+      9219,
+      9015
+    ]
+  },
+  {
+    "cluster_id": "N038",
+    "source_cluster_id": 90,
+    "source_cluster_size": 28,
+    "tickets": [
+      "can you help me to recober the PIN of my account?",
+      "I do not know what I need to do to recover my account PIN",
+      "i have got to retrieve my account pin how could i do it",
+      "what do I have to do to recover the PIN of my account?",
+      "is it possible to retrieve my account PIN?",
+      "what do i have to do to retrieve my account pin",
+      "I need to recover my account PIN",
+      "where do I recover the PIN of my account?",
+      "someone stole my goddamn account PIN, want help resyoring it",
+      "I try to retrieve mt account PIN"
+    ],
+    "dataset_row_indices": [
+      20163,
+      20136,
+      20738,
+      20834,
+      20071,
+      20492,
+      20231,
+      20175,
+      20656,
+      19927
+    ]
+  },
+  {
+    "cluster_id": "N039",
+    "source_cluster_id": 94,
+    "source_cluster_size": 64,
+    "tickets": [
+      "need help speaking with an agent",
+      "help me talk to a agent",
+      "I am trying to speak to an agent",
+      "help me speaking with a goddamn agent",
+      "help me talk with an agent",
+      "help talking with an agent",
+      "uare not helpful could uhelp me talk to a damn agent",
+      "i want help talking with an agent",
+      "can you help me talking with an agent?",
+      "speak with agent"
+    ],
+    "dataset_row_indices": [
+      9299,
+      9053,
+      9206,
+      9770,
+      9409,
+      9766,
+      9050,
+      9683,
+      8999,
+      9622
+    ]
+  },
+  {
+    "cluster_id": "N040",
+    "source_cluster_id": 98,
+    "source_cluster_size": 13,
+    "tickets": [
+      "I cannot register, how do I notify of signup errors?",
+      "i cant register how to inform of a damn sign-up issue",
+      "I cannot create an account, notify of registration problems",
+      "i cant register how could i notify of sign-up issues",
+      "I cannot register, inform of a signup issue",
+      "I can't register, inform of signup problems",
+      "I can't register, help to inform of a signup issue",
+      "I can't register, how could I report signup problems?",
+      "I cannot register,I have got to inform of signup problems",
+      "i cant register can ya help me to report a signup error"
+    ],
+    "dataset_row_indices": [
+      21415,
+      21574,
+      21714,
+      21327,
+      21429,
+      21440,
+      21276,
+      21035,
+      21706,
+      21667
+    ]
+  },
+  {
+    "cluster_id": "N041",
+    "source_cluster_id": 100,
+    "source_cluster_size": 39,
+    "tickets": [
+      "I try to see at what time I can reach customer assistance",
+      "wanna check at what time i can reach customer assistance",
+      "where do i see at what time i can call customer assistance",
+      "wanna see at what time i can reach customer assistance",
+      "I want to see at what time I can call customer assistance",
+      "help seeing at what time i can contact customer assistance",
+      "tell me at what time I can call customer assistance",
+      "help to see at what time i can call customer assistance",
+      "I have to see at what time I can reach customer assistance",
+      "how can I see at what time I can call customer assistance?"
+    ],
+    "dataset_row_indices": [
+      8907,
+      7995,
+      8289,
+      8100,
+      7962,
+      8238,
+      8805,
+      8455,
+      8716,
+      8598
+    ]
+  },
+  {
+    "cluster_id": "N042",
+    "source_cluster_id": 103,
+    "source_cluster_size": 14,
+    "tickets": [
+      "need help chatting with an agent",
+      "I do not know what I have to dp to chat with an agent",
+      "what do i have to do to chat with an agent",
+      "I do not know how I can chat with an agent",
+      "i dont know what to do to chat with an agent",
+      "i dont know what i need to do to chat with an agent",
+      "I don't understand you, help me to chat with an agent",
+      "i cannot understand ui want assistance to chat with an agent",
+      "you are not helpful, how to chat with an agent?",
+      "I need to chat with an agent, can you help me?"
+    ],
+    "dataset_row_indices": [
+      8968,
+      8964,
+      9166,
+      8939,
+      9479,
+      9174,
+      9702,
+      9818,
+      9636,
+      9846
+    ]
+  },
+  {
+    "cluster_id": "N043",
+    "source_cluster_id": 104,
+    "source_cluster_size": 22,
+    "tickets": [
+      "chat with a human agent",
+      "chatting with humnan agent",
+      "I can't understand you, can I chat with a human agent?",
+      "is it possible to chat with a human  agent?",
+      "i need help to chat with an human agent",
+      "I need assistance to chat with a human agent",
+      "I do not know how to chat with a fucking human agent",
+      "what do I need to do to chat with a human agent ?",
+      "you are not being helpful, help chatting with a human agent",
+      "i dont know how i ca chat with a human agent"
+    ],
+    "dataset_row_indices": [
+      9746,
+      9347,
+      9824,
+      9403,
+      9355,
+      9831,
+      9429,
+      9444,
+      9909,
+      9009
+    ]
+  },
+  {
+    "cluster_id": "N044",
+    "source_cluster_id": 106,
+    "source_cluster_size": 23,
+    "tickets": [
+      "delete premium account",
+      "i do not nkow how to delete the premium account",
+      "i dont know how i can remove my premium account",
+      "i do not know how i can remove the premium account",
+      "I don't know what I have to do to delete a premium account",
+      "I do not want the premium account, can I delete it?",
+      "I do not know what to do to remove a premium account",
+      "I don't know how to remove my premium account",
+      "I want assistance deleting my premium account",
+      "I would like to delete my premium account"
+    ],
+    "dataset_row_indices": [
+      11124,
+      11084,
+      11711,
+      11067,
+      11480,
+      11205,
+      11555,
+      11143,
+      11385,
+      10980
+    ]
+  },
+  {
+    "cluster_id": "N045",
+    "source_cluster_id": 117,
+    "source_cluster_size": 15,
+    "tickets": [
+      "information about the deletion of a {{Account Type}} account",
+      "give me information about the deletion of my {{Account Type}} account",
+      "give me information about the deletion of a {{Account Type}} account",
+      "I need information about the deletion of my {{Account Type}} account",
+      "where can I get information about a {{Account Type}} account deletion?",
+      "find information about the deletion of a {{Account Type}} account",
+      "where could I get information about {{Account Type}} account deletions?",
+      "where can i get information about an {{Account Type}} account deletion",
+      "how can I find information about {{Account Type}} account deletions?",
+      "where can i find information about a {{Account Type}} account deletion"
+    ],
+    "dataset_row_indices": [
+      11236,
+      11522,
+      11693,
+      11107,
+      11485,
+      11315,
+      11027,
+      11405,
+      11551,
+      11173
+    ]
+  },
+  {
+    "cluster_id": "N046",
+    "source_cluster_id": 118,
+    "source_cluster_size": 13,
+    "tickets": [
+      "I want information about the removal of my {{Account Type}} account",
+      "I would like information about the removal of a {{Account Type}} account",
+      "give me information about the removal of a {{Account Type}} account",
+      "give me information about  the removal of my {{Account Type}} account",
+      "I would like information about a {{Account Type}} account removal",
+      "would you give meinformation about {{Account Type}} account removals?",
+      "have a questiin about the removal of a {{Account Type}} account",
+      "where can I find information about a {{Account Type}} account removal?",
+      "where can i get information about a {{Account Type}} account removal",
+      "I am trying to find information about {{Account Type}} account removals"
+    ],
+    "dataset_row_indices": [
+      11299,
+      11503,
+      11798,
+      11186,
+      11154,
+      11768,
+      11591,
+      11465,
+      11029,
+      11539
+    ]
+  },
+  {
+    "cluster_id": "N047",
+    "source_cluster_id": 124,
+    "source_cluster_size": 11,
+    "tickets": [
+      "reporting issues creating account",
+      "report issue creating account",
+      "report issues creating account",
+      "report problems creating profile",
+      "reporting issue creating user",
+      "report issue creating user",
+      "report issues creating user",
+      "issues creating account",
+      "issue creating account",
+      "reporting issue creating account"
+    ],
+    "dataset_row_indices": [
+      21038,
+      21432,
+      21229,
+      21696,
+      21688,
+      21458,
+      21416,
+      21259,
+      21488,
+      21636
+    ]
+  },
+  {
+    "cluster_id": "N048",
+    "source_cluster_id": 126,
+    "source_cluster_size": 19,
+    "tickets": [
+      "notify of errorw with online registration",
+      "I have to notify of registration errors",
+      "i need assistance to notify of an error with registrations",
+      "notify of errors with registrations",
+      "I want to notify of registration errors",
+      "is it possible to notify of a registration error?",
+      "can I notify of an error with registrations?",
+      "help me notify of errors with registrations",
+      "I want to notify of goddamn registration errors",
+      "I try to notify of an error with registrations"
+    ],
+    "dataset_row_indices": [
+      21279,
+      21409,
+      21274,
+      21438,
+      21075,
+      21047,
+      21100,
+      21093,
+      21375,
+      21850
+    ]
+  },
+  {
+    "cluster_id": "N049",
+    "source_cluster_id": 127,
+    "source_cluster_size": 21,
+    "tickets": [
+      "I want assistanceinforming of errors with a registration",
+      "i dont kno how to inform of an error with a registration",
+      "I want assistance to inform of errors with registrations",
+      "need to infomr of an error with registrations",
+      "informing of registration error",
+      "I want help to inform of an error with registrations",
+      "assistance to inform of an error with a registration",
+      "i need help informing of registration errors",
+      "I don't know what to do to inform of a registration error",
+      "I need to inform of an error with registrations"
+    ],
+    "dataset_row_indices": [
+      20899,
+      20998,
+      21763,
+      20942,
+      21137,
+      21682,
+      21381,
+      20974,
+      20993,
+      21168
+    ]
+  },
+  {
+    "cluster_id": "N050",
+    "source_cluster_id": 128,
+    "source_cluster_size": 12,
+    "tickets": [
+      "open {{Account Category}} account for wife",
+      "create {{Account Category}} account for wife",
+      "opening {{Account Category}} account for wife",
+      "new {{Account Category}} account for wife",
+      "new {{Account Category}} acount for wife",
+      "create {{Account Category}} accountfor wife",
+      "new {{Account Type}} account for wife",
+      "create {{Account Type}} accountfor wife",
+      "create {{Account Type}} account for wife",
+      "opening {{Account Type}} account for wife"
+    ],
+    "dataset_row_indices": [
+      10172,
+      10049,
+      10837,
+      10518,
+      10302,
+      10819,
+      10279,
+      10328,
+      10435,
+      10284
+    ]
+  },
+  {
+    "cluster_id": "N051",
+    "source_cluster_id": 130,
+    "source_cluster_size": 21,
+    "tickets": [
+      "help to use the standard account",
+      "how do i use the standard account",
+      "I want help to use the standard account",
+      "want assistance to use the standard account",
+      "i have to use the standard account i need help",
+      "could ya help me to use the standard account",
+      "how to use the standard account?",
+      "how to use the standard account",
+      "i want assistance to use the standard account",
+      "what do I have to do to use the standard account?"
+    ],
+    "dataset_row_indices": [
+      24242,
+      24105,
+      24785,
+      24598,
+      24062,
+      24875,
+      24564,
+      24412,
+      24104,
+      24291
+    ]
+  },
+  {
+    "cluster_id": "N052",
+    "source_cluster_id": 134,
+    "source_cluster_size": 24,
+    "tickets": [
+      "need help seeing when my order is gonna arrive",
+      "want help seeing when my order is gonna arrive",
+      "can you help me see when my order is going to arrive?",
+      "where to see when my order is gonna arrive",
+      "I need to see when my order is going to arrive, help me",
+      "what do i have to do to see when my order is gonna arrive",
+      "help me see when my order is going to arrive",
+      "where could i see when my order is gonna arrive",
+      "where to check when my order is going to arrive?",
+      "need assistance seeing when my shipment is gonna arrive"
+    ],
+    "dataset_row_indices": [
+      13344,
+      13881,
+      12938,
+      13147,
+      12985,
+      13325,
+      12933,
+      13809,
+      13399,
+      13364
+    ]
+  },
+  {
+    "cluster_id": "N053",
+    "source_cluster_id": 137,
+    "source_cluster_size": 11,
+    "tickets": [
+      "help seeing at what time customer service available is",
+      "wanna see at what time customer service available is",
+      "I want to see at what time customer service available is",
+      "can ya show me at what time customer service available is",
+      "how to see at what time customer service available is?",
+      "need help to see at what time customer service availabl is",
+      "help to see at what time customer service available is",
+      "help me to see at what time customer service available is",
+      "help me see at what time customer service available is",
+      "tell me at what time customer service available is"
+    ],
+    "dataset_row_indices": [
+      8893,
+      8869,
+      7938,
+      8663,
+      7959,
+      8178,
+      8475,
+      8043,
+      8411,
+      8591
+    ]
+  },
+  {
+    "cluster_id": "N054",
+    "source_cluster_id": 138,
+    "source_cluster_size": 44,
+    "tickets": [
+      "show me at what time I can call customer service",
+      "how can i see at what time i can contact customer service",
+      "can I see at what time I can reach customer service?",
+      "check at what time i can reach ucstomer service",
+      "I want to see at what time I can call customer service",
+      "I want to check at what time I can reach customer serfvice",
+      "where do i cherck at what time i can call customer service",
+      "how do I see at what time I can contact customer service?",
+      "how do i see at what time i can recah customer service",
+      "can uhelp me check at what time i can reach customer service"
+    ],
+    "dataset_row_indices": [
+      8152,
+      8803,
+      8536,
+      8253,
+      8516,
+      7955,
+      8441,
+      8382,
+      8167,
+      8749
+    ]
+  },
+  {
+    "cluster_id": "N055",
+    "source_cluster_id": 142,
+    "source_cluster_size": 21,
+    "tickets": [
+      "correct info on {{Account Type}} account",
+      "correcting details on {{Account Type}} account",
+      "correct information on {{Account Type}} account",
+      "correctinmg details on {{Account Type}} account",
+      "updaing info on {{Account Type}} account",
+      "correcting information on {{Account Type}} account",
+      "correcting info on {{Account Type}} aqccount",
+      "pudate info on {{Account Type}} account",
+      "correcting info on {{Account Type}} account",
+      "correct data on {{Account Type}} account"
+    ],
+    "dataset_row_indices": [
+      14662,
+      14070,
+      13935,
+      14568,
+      14583,
+      14391,
+      13958,
+      14244,
+      13979,
+      13934
+    ]
+  },
+  {
+    "cluster_id": "N056",
+    "source_cluster_id": 148,
+    "source_cluster_size": 34,
+    "tickets": [
+      "I never use the {{Account Type}} account, I need help canceling it",
+      "cancel {{Account Type}} acount",
+      "I don't know what I need to do to cancel the {{Account Type}} avcount",
+      "help me canceling my {{Account Type}} account",
+      "how to cancel a {{Account Type}} account?",
+      "can ya help me cancel a {{Account Type}} cacount",
+      "need assistance to cancel the {{Account Type}} account",
+      "I want to cancel the {{Account Type}} account",
+      "I'm trying to cancel the {{Account Type}} account",
+      "I do not use my {{Account Type}} account, I want assistance cancelling it"
+    ],
+    "dataset_row_indices": [
+      11799,
+      11608,
+      11156,
+      10989,
+      11003,
+      11002,
+      11479,
+      11781,
+      11371,
+      11384
+    ]
+  },
+  {
+    "cluster_id": "N057",
+    "source_cluster_id": 149,
+    "source_cluster_size": 24,
+    "tickets": [
+      "help recovering the password of my profile",
+      "I have lost my user profile password, help me recover it",
+      "how do I retrieve the password of my user profile?",
+      "I need to recover my profile password",
+      "is it possible to retrieve the password of my user profile",
+      "want help to recover my user profile password",
+      "I don't know how I can recover the password of my profile",
+      "need assistance retrieving tthe password of my user profile",
+      "I do not know how to recover my profile password",
+      "can you help me recover my user profile password?"
+    ],
+    "dataset_row_indices": [
+      20677,
+      20769,
+      20488,
+      20015,
+      20721,
+      20017,
+      20447,
+      19988,
+      20628,
+      20055
+    ]
+  },
+  {
+    "cluster_id": "N058",
+    "source_cluster_id": 152,
+    "source_cluster_size": 17,
+    "tickets": [
+      "I do not know what to do to see when will my purchase arrive",
+      "I have to see when will my purchase arrive, help me",
+      "I want help to check when will my purchase arrive",
+      "where could I see when will my purchase arrive?",
+      "I want assistance to check when will my purchase arrive",
+      "I need help to check when will my purchase arrive",
+      "can you help me checking when will my purchase arrive?",
+      "I am trying to see when will my purchase arrive",
+      "when is my purchase gonna arrive",
+      "I don't know how to check when will my purchase arrive"
+    ],
+    "dataset_row_indices": [
+      13410,
+      13652,
+      13784,
+      13714,
+      13330,
+      13697,
+      13362,
+      13510,
+      13686,
+      13873
+    ]
+  },
+  {
+    "cluster_id": "N059",
+    "source_cluster_id": 156,
+    "source_cluster_size": 42,
+    "tickets": [
+      "where to report a problem with signup",
+      "I do not know how I can report issues with a sign-up",
+      "i do not know how i can report an issue with sign-up",
+      "where do I report an issue iwth sign-up?",
+      "where do I report an issue wiht signup?",
+      "I don't know how I could report issues with a sign-up",
+      "where can I report a problem with a signup?",
+      "where to report sign-up problems?",
+      "I would like to report issues with sign-up",
+      "where can I report sign-up problems?"
+    ],
+    "dataset_row_indices": [
+      21253,
+      21256,
+      21174,
+      21811,
+      21153,
+      21154,
+      21083,
+      21790,
+      21391,
+      21059
+    ]
+  },
+  {
+    "cluster_id": "N060",
+    "source_cluster_id": 158,
+    "source_cluster_size": 20,
+    "tickets": [
+      "I cannot understand you, I want to speak to a person",
+      "I do not understand you, can you help me talk to a person?",
+      "I do not understand you, I need help to speak with a person",
+      "I cannot understand you, I have got to speak with someone",
+      "I cannot understand you, I need help speaking to someone",
+      "I cannot understand a word you say, can I contact someone?",
+      "I cannot understand you, I have to contact a person",
+      "I do not understand you, could I contact a person?",
+      "I don't understand you, help talking to a goddamn person",
+      "I don't understand you, I need help talking to a person"
+    ],
+    "dataset_row_indices": [
+      9300,
+      9781,
+      9364,
+      9295,
+      9589,
+      9804,
+      8991,
+      9873,
+      9572,
+      9800
+    ]
+  },
+  {
+    "cluster_id": "N061",
+    "source_cluster_id": 160,
+    "source_cluster_size": 16,
+    "tickets": [
+      "i do not know what to od to cancel the freemium account",
+      "i need help to cancel a freemium account",
+      "I need assistance to cancel my freemium account",
+      "canceling freemium account",
+      "i dont know what to do to cancel a freemium account",
+      "need assistance to cancel my freemium account",
+      "i dont use m freemium account I'm trying to cancel it",
+      "I have a question about a freemium account cancellation",
+      "can ya help me to cancel my freemium account",
+      "cancel freemium account"
+    ],
+    "dataset_row_indices": [
+      11115,
+      11071,
+      11716,
+      10921,
+      11408,
+      11217,
+      11176,
+      11595,
+      11139,
+      11755
+    ]
+  },
+  {
+    "cluster_id": "N062",
+    "source_cluster_id": 161,
+    "source_cluster_size": 29,
+    "tickets": [
+      "where can I getinformation about a freemium account removal?",
+      "how can I get information about freemium account deletions?",
+      "I want information about the removal of my freemium account",
+      "how can i get information about a freemium account deletion",
+      "find information about the deletion of my freemium account",
+      "question about the deletion of my freemium account",
+      "delete freemium account",
+      "delete freemium acvount",
+      "give me information about the deletion of my Freemiumaccount",
+      "remove freemium account"
+    ],
+    "dataset_row_indices": [
+      11335,
+      11636,
+      11394,
+      11797,
+      11460,
+      11668,
+      11850,
+      11896,
+      11559,
+      10977
+    ]
+  },
+  {
+    "cluster_id": "N063",
+    "source_cluster_id": 163,
+    "source_cluster_size": 53,
+    "tickets": [
+      "modify info on premium account",
+      "change data on premium account",
+      "modify data on premium account",
+      "modifying details on premium account",
+      "changing data on premium account",
+      "modifying info on premium account",
+      "modifying data on premium account",
+      "change information on premium account",
+      "changing information on premium account",
+      "modify details on premium account"
+    ],
+    "dataset_row_indices": [
+      13992,
+      14619,
+      14630,
+      14373,
+      14658,
+      14198,
+      14787,
+      14678,
+      14850,
+      14034
+    ]
+  },
+  {
+    "cluster_id": "N064",
+    "source_cluster_id": 164,
+    "source_cluster_size": 10,
+    "tickets": [
+      "create platinum account for wife",
+      "new platinum acount for wife",
+      "new platinum account for wife",
+      "open platinum account for wife",
+      "can I create a new bloody platinum account for my wife?",
+      "open platinum cacount for wife",
+      "I'm trying to open a platinum account for my fiance",
+      "how to create a platinum account for my fiance?",
+      "can ya help me to create a platinum account for my fiance",
+      "I want help to create a platinum account for my fiance"
+    ],
+    "dataset_row_indices": [
+      10553,
+      10209,
+      10095,
+      9992,
+      10831,
+      10703,
+      10903,
+      10395,
+      9962,
+      10503
+    ]
+  },
+  {
+    "cluster_id": "N065",
+    "source_cluster_id": 167,
+    "source_cluster_size": 10,
+    "tickets": [
+      "change to standard acount",
+      "new standard acount",
+      "I'd like to change to the standard acconut",
+      "where to change to the standard accout",
+      "using standard accouny",
+      "edit standard accont",
+      "I need to switch to the standard acconut",
+      "use standard acdcount",
+      "open a standard acocunt",
+      "is it possible to remove the standardaccount?"
+    ],
+    "dataset_row_indices": [
+      24872,
+      10533,
+      24076,
+      24364,
+      24039,
+      13907,
+      24128,
+      23960,
+      10050,
+      11859
+    ]
+  },
+  {
+    "cluster_id": "N066",
+    "source_cluster_id": 168,
+    "source_cluster_size": 18,
+    "tickets": [
+      "need assistance talking to someone",
+      "I want assistance to speak to somebody",
+      "i need assistance talking to a person",
+      "want assistance speaking with a person",
+      "assistance to talk with someone",
+      "assistance speaking with somebody",
+      "need assistance to talk to someone",
+      "assistance talking with a person",
+      "want assistance to speak with someone",
+      "i want assistance to talk to a person"
+    ],
+    "dataset_row_indices": [
+      9455,
+      9471,
+      9370,
+      9190,
+      8972,
+      9890,
+      8950,
+      8965,
+      9052,
+      8955
+    ]
+  },
+  {
+    "cluster_id": "N067",
+    "source_cluster_id": 174,
+    "source_cluster_size": 17,
+    "tickets": [
+      "help me creating a {{Account Category}} account for my daughter",
+      "is it possible to create a {{Account Category}} accojnt for my daughter?",
+      "opening new {{Account Category}} account for daughter",
+      "creating new {{Account Category}} account for daughter",
+      "opneing new {{Account Category}} account for daughter",
+      "where to create a {{Account Category}} account for my daughter?",
+      "I need help to open a {{Account Category}} account for my daughter",
+      "can I open a {{Account Category}} account for my daughter?",
+      "how do  i open a {{Account Category}} account for my daughter",
+      "i dont know how to open a {{Account Category}} account for my daughter"
+    ],
+    "dataset_row_indices": [
+      10188,
+      10512,
+      10240,
+      10297,
+      10007,
+      10449,
+      10618,
+      10442,
+      10740,
+      10029
+    ]
+  },
+  {
+    "cluster_id": "N068",
+    "source_cluster_id": 175,
+    "source_cluster_size": 36,
+    "tickets": [
+      "i want help changing to the gold account",
+      "I can't change to the damn gold account",
+      "where can i change to the gold account",
+      "can ya help me to change to the gold account",
+      "help me to change to the gold account",
+      "could you help me to change to the gold account?",
+      "how to change to the gold account?",
+      "I have to change to the gold account",
+      "I want to change to the gold account, help me",
+      "I need to change to the gold account"
+    ],
+    "dataset_row_indices": [
+      24533,
+      24188,
+      24626,
+      24675,
+      23937,
+      24248,
+      23985,
+      23964,
+      24000,
+      24743
+    ]
+  },
+  {
+    "cluster_id": "N069",
+    "source_cluster_id": 176,
+    "source_cluster_size": 35,
+    "tickets": [
+      "need assistance recovering the PIN code of my account",
+      "i want help retrieving my pin code",
+      "help me to retrieve my PIN code",
+      "can ya help me retrieve the pin code of my acocunt",
+      "I need assistance recovering the PIN code of my account",
+      "I want help recovering my PIN code",
+      "i have to recover my avcount pin code",
+      "recover the PIN code of my account",
+      "is it possible to retrieve the pin code of my account",
+      "can you help me to recover my PIN code?"
+    ],
+    "dataset_row_indices": [
+      20805,
+      20551,
+      19979,
+      20520,
+      20324,
+      20081,
+      19939,
+      20485,
+      20209,
+      19913
+    ]
+  },
+  {
+    "cluster_id": "N070",
+    "source_cluster_id": 180,
+    "source_cluster_size": 16,
+    "tickets": [
+      "what do I have to do to cancel my {{Account Category}} acdcount?",
+      "could ya help me cancel the {{Account Category}} account",
+      "would it be possible to cancel a {{Account Category}} account?",
+      "how can I cancel the {{Account Category}} account?",
+      "I'm trying to cancel my {{Account Category}} account",
+      "canceling {{Account Category}} account",
+      "what do I have to do to cancel my {{Account Category}} account?",
+      "I do not know how I could cancel a {{Account Category}} account",
+      "I don't know what to do to cancel my {{Account Category}} account",
+      "can ya help me to cancel an {{Account Category}} account"
+    ],
+    "dataset_row_indices": [
+      11001,
+      11504,
+      11701,
+      11145,
+      11260,
+      11028,
+      11648,
+      11841,
+      11475,
+      10930
+    ]
+  },
+  {
+    "cluster_id": "N071",
+    "source_cluster_id": 182,
+    "source_cluster_size": 16,
+    "tickets": [
+      "problems with {{Account Category}} account deletions",
+      "have a problem with the removal of my {{Account Category}} account",
+      "problems with the removal of my {{Account Category}} account",
+      "problem with {{Account Category}} acount deletions",
+      "I have a question about my {{Account Category}} account deletion",
+      "problem with {{Account Category}} account deletions",
+      "problem with the deletion of a {{Account Category}} account",
+      "question about the deletion of my {{Account Category}} account",
+      "have a question about the deletion of my {{Account Category}} account",
+      "I have problems with the deletion of my {{Account Category}} account"
+    ],
+    "dataset_row_indices": [
+      11075,
+      11348,
+      11548,
+      11530,
+      11702,
+      11534,
+      10997,
+      10940,
+      11748,
+      11309
+    ]
+  },
+  {
+    "cluster_id": "N072",
+    "source_cluster_id": 185,
+    "source_cluster_size": 12,
+    "tickets": [
+      "I am trying to find information about opening a {{Account Type}} account",
+      "I need information about opening a {{Account Type}} account",
+      "I want to know  more about opening {{Account Type}} accounts",
+      "I want information about opening a {{Account Type}} account",
+      "give me information about opening a {{Account Type}} account",
+      "can you give me information about opening {{Account Type}} accounts?",
+      "give me information about opening {{Account Type}} accounts",
+      "I want to know more about opening a {{Account Type}} account",
+      "can ya tell me more about opening {{Account Type}} accounts",
+      "find information about opening {{Account Type}} accounts"
+    ],
+    "dataset_row_indices": [
+      10285,
+      9968,
+      9970,
+      10734,
+      10858,
+      10496,
+      9956,
+      10465,
+      10775,
+      10181
+    ]
+  },
+  {
+    "cluster_id": "N073",
+    "source_cluster_id": 186,
+    "source_cluster_size": 31,
+    "tickets": [
+      "how could I open a {{Account Type}} account?",
+      "I need assistance with opening a {{Account Type}} acount",
+      "help me opening a new goddamn {{Account Type}} acconut",
+      "what do I need to do to open a {{Account Type}} account?",
+      "I want to open a new goddamn {{Account Type}} account, how do I do it?",
+      "help with opening a {{Account Type}} account",
+      "open a {{Account Type}} account",
+      "i need a {{Account Type}} account could i openm it",
+      "I don't know what I have to do to open a {{Account Type}} account",
+      "i do not know what i need to do to open a {{Account Type}} account"
+    ],
+    "dataset_row_indices": [
+      10299,
+      10343,
+      10584,
+      10714,
+      10073,
+      10256,
+      9994,
+      10158,
+      10192,
+      10884
+    ]
+  },
+  {
+    "cluster_id": "N074",
+    "source_cluster_id": 188,
+    "source_cluster_size": 49,
+    "tickets": [
+      "I don't know how I can change to the {{Account Type}} account",
+      "wannma change to the {{Account Type}} account i need help",
+      "need help to change to the {{Account Type}} account",
+      "I do not know how I could change to the goddamn {{Account Type}} account",
+      "i do not know how i can change to the damn {{Account Type}} account",
+      "can ya help me change to the {{Account Type}} account",
+      "I don't know how to change to the {{Account Type}} account",
+      "want help to change to the {{Account Type}} account",
+      "can you help me to change to the goddamn {{Account Type}} account?",
+      "wanna change  to the {{Account Type}} account help me"
+    ],
+    "dataset_row_indices": [
+      24005,
+      24681,
+      24622,
+      24403,
+      24162,
+      24232,
+      24014,
+      24008,
+      24166,
+      24191
+    ]
+  },
+  {
+    "cluster_id": "N075",
+    "source_cluster_id": 192,
+    "source_cluster_size": 30,
+    "tickets": [
+      "i dont know how i can speak with customer service",
+      "I don't know how I can speak with customer service",
+      "I do not know how I can speak to customer service",
+      "I need to speak to customer service, how do I do it?",
+      "i dont know how i can talk to customer service",
+      "I don't know how to talk with customer service",
+      "I want to talk to customer service, how do I do it?",
+      "I don't know how I can speak wih customer service",
+      "i do not know what to do to speak to customer service",
+      "how do I speak to customer service?"
+    ],
+    "dataset_row_indices": [
+      8092,
+      8545,
+      8685,
+      8579,
+      8489,
+      8265,
+      8527,
+      8670,
+      7929,
+      8741
+    ]
+  },
+  {
+    "cluster_id": "N076",
+    "source_cluster_id": 193,
+    "source_cluster_size": 36,
+    "tickets": [
+      "I want to speak with customer service, helpme",
+      "I ned to speak to customer service",
+      "hel me speak to customer service",
+      "I want help to talk to customer service",
+      "I want to talk to customer service",
+      "I need to talk with customer service",
+      "I want help speaking to customer service",
+      "need to speak to customersupport can ya help me",
+      "i need help speaking to customer service",
+      "help me to talk to customer suport"
+    ],
+    "dataset_row_indices": [
+      8258,
+      8038,
+      8791,
+      8686,
+      8219,
+      8172,
+      8840,
+      8763,
+      8215,
+      8180
+    ]
+  },
+  {
+    "cluster_id": "N077",
+    "source_cluster_id": 198,
+    "source_cluster_size": 14,
+    "tickets": [
+      "I need to create a gold account for my fiance",
+      "i want help to create a gold account for my fiance",
+      "where do i open a gold account for my fiance",
+      "how can I create a gold account for my fiance?",
+      "create gold account for wife",
+      "create new gold account for daughter",
+      "create gold accountfor wife",
+      "opening gold account for wife",
+      "open gold account for wife",
+      "new gold account for wife"
+    ],
+    "dataset_row_indices": [
+      10787,
+      10364,
+      10312,
+      10855,
+      10813,
+      10823,
+      10655,
+      10811,
+      9952,
+      10301
+    ]
+  },
+  {
+    "cluster_id": "N078",
+    "source_cluster_id": 201,
+    "source_cluster_size": 29,
+    "tickets": [
+      "would it be possible to see when will my package arrive?",
+      "need help seeing when my packageis going to arrive",
+      "I need help to check when my package is going to arrive",
+      "is it possible to see when will my package arrive?",
+      "I do not know how I can check when will my package arrive",
+      "wanna check whne my package is gonna arrive i need help",
+      "I do not knoe how I can see when will my package arrive",
+      "I need to see when will my package arrive, how can I do it?",
+      "I need to see when will my package arrive, help me",
+      "can  ya help me checking when my package is gonna arrive"
+    ],
+    "dataset_row_indices": [
+      13708,
+      12900,
+      13215,
+      13460,
+      12924,
+      13356,
+      13375,
+      13870,
+      12968,
+      13742
+    ]
+  },
+  {
+    "cluster_id": "N079",
+    "source_cluster_id": 206,
+    "source_cluster_size": 19,
+    "tickets": [
+      "how  can I use the freemium account?",
+      "how to use the freemium account?",
+      "how do I use the freemium account?",
+      "i want help ti use the freemium account",
+      "can you help me using the freemium account?",
+      "I want help using the freemium account",
+      "help to use the freemium account",
+      "help me usew the freemium account",
+      "help using the freemium account",
+      "need help touse the freemium account"
+    ],
+    "dataset_row_indices": [
+      23971,
+      24567,
+      24066,
+      24804,
+      24841,
+      24011,
+      24511,
+      24746,
+      24543,
+      24480
+    ]
+  },
+  {
+    "cluster_id": "N080",
+    "source_cluster_id": 210,
+    "source_cluster_size": 42,
+    "tickets": [
+      "correcting details on platinum account",
+      "chnge data on platinum account",
+      "update platinum account",
+      "correcting data on platinum account",
+      "updating details on platinum account",
+      "changing information on platinum account",
+      "update data on platinum account",
+      "update information on platinum account",
+      "modify data on platinum account",
+      "changing info on platinum account"
+    ],
+    "dataset_row_indices": [
+      14179,
+      14099,
+      14881,
+      14412,
+      13965,
+      14554,
+      14218,
+      14696,
+      14491,
+      14702
+    ]
+  },
+  {
+    "cluster_id": "N081",
+    "source_cluster_id": 211,
+    "source_cluster_size": 10,
+    "tickets": [
+      "can you help me talk to customer assistance ?",
+      "I need to talk with customer assistance, can you help me?",
+      "can you help me to speak with customer assistance?",
+      "I want to talk with customer assistance, could you help me?",
+      "can you help me talking with customer assistance?",
+      "can you help me speaking to customer assistance?",
+      "I want to speak with customer assistance, can you help me?",
+      "I want to talk to customer assistance, will you help me?",
+      "can you help me to speak to customer assistance?",
+      "can you help me talk with customer assistance?"
+    ],
+    "dataset_row_indices": [
+      8546,
+      7986,
+      8347,
+      8407,
+      7923,
+      8040,
+      7981,
+      8199,
+      8775,
+      8065
+    ]
+  },
+  {
+    "cluster_id": "N082",
+    "source_cluster_id": 217,
+    "source_cluster_size": 45,
+    "tickets": [
+      "I have got to create a pro account",
+      "where can I get information about opening a pro account?",
+      "creating new pro account",
+      "I want information about opening a pro account",
+      "creating pro account",
+      "i have problems with opening a pro account",
+      "I would like to create a pro account, how to do it?",
+      "I don't know what to do to create a pro account",
+      "i want assistance creating a pro account",
+      "can you help me opening a pro account?"
+    ],
+    "dataset_row_indices": [
+      10109,
+      10220,
+      10137,
+      10728,
+      10087,
+      10729,
+      10271,
+      9927,
+      10020,
+      10904
+    ]
+  },
+  {
+    "cluster_id": "N083",
+    "source_cluster_id": 219,
+    "source_cluster_size": 18,
+    "tickets": [
+      "I do not know what to do to chat with someone",
+      "how acn I chat with somebody?",
+      "I don't know what to do to chat with somebody",
+      "I don't know what I need to do to chat with a person",
+      "i dont know how to chat with someone",
+      "what do I need to do to chat wth a person?",
+      "what do I need to do to chat with a person?",
+      "what do i need to do to chat with somebody",
+      "i do not know what i have to do to chat with somebody",
+      "I do not know what I need to do to chat with somebody"
+    ],
+    "dataset_row_indices": [
+      9057,
+      9847,
+      9020,
+      9086,
+      9603,
+      9581,
+      9257,
+      9652,
+      9749,
+      9438
+    ]
+  },
+  {
+    "cluster_id": "N084",
+    "source_cluster_id": 222,
+    "source_cluster_size": 22,
+    "tickets": [
+      "can you help me speaking with a human agent ?",
+      "i canttalk to a human agent",
+      "help speaking to a human agent",
+      "i need help speaking to a human agent",
+      "i need help to speak with an human agent",
+      "I need to speak with a human agent",
+      "I need help to speak with a human agent",
+      "i have to speak with a bloody human agent",
+      "i have to speak to an human agent",
+      "speak to human agent"
+    ],
+    "dataset_row_indices": [
+      9610,
+      8920,
+      9495,
+      9344,
+      9874,
+      9031,
+      9460,
+      9764,
+      9405,
+      9285
+    ]
+  },
+  {
+    "cluster_id": "N085",
+    "source_cluster_id": 224,
+    "source_cluster_size": 22,
+    "tickets": [
+      "can I open a freemium account?",
+      "can you help me open a freemium account?",
+      "can you help me to open a freemium account?",
+      "I do not know how to open a damn freemium account",
+      "iwant a freemium account for my husband open it",
+      "opening new freemium account",
+      "i want information about opening a freemium account",
+      "wanna know more about opening freemium accounts",
+      "opening freemium account",
+      "open another freemium account"
+    ],
+    "dataset_row_indices": [
+      10014,
+      10375,
+      10196,
+      10186,
+      9937,
+      9919,
+      10481,
+      10155,
+      10414,
+      10738
+    ]
+  },
+  {
+    "cluster_id": "N086",
+    "source_cluster_id": 228,
+    "source_cluster_size": 18,
+    "tickets": [
+      "watn assistance removing a standard account",
+      "I don't know what I need to do to remove my standard account",
+      "i dont know how i can remove the  damn standard account",
+      "I want assistance to remove the standard account",
+      "I don't know what to do to remove the standard account",
+      "I don't need my damn standard account, I have to remove it",
+      "could you help me to remove the damn standard account?",
+      "I do not know how I can remove the standard account",
+      "remove standard account",
+      "removing standard account"
+    ],
+    "dataset_row_indices": [
+      10955,
+      11056,
+      11658,
+      11838,
+      11130,
+      11543,
+      11707,
+      11659,
+      11055,
+      11789
+    ]
+  },
+  {
+    "cluster_id": "N087",
+    "source_cluster_id": 229,
+    "source_cluster_size": 10,
+    "tickets": [
+      "updating details on standard account",
+      "update information on standard account",
+      "update details on standard account",
+      "updating information on standard account",
+      "update info on standard account",
+      "updating detais on standard account",
+      "updating informtaion on standard account",
+      "update standard account",
+      "update data on standard account",
+      "updating data on standard account"
+    ],
+    "dataset_row_indices": [
+      14294,
+      14638,
+      14602,
+      14338,
+      14005,
+      14882,
+      14478,
+      14370,
+      14418,
+      14096
+    ]
+  },
+  {
+    "cluster_id": "N088",
+    "source_cluster_id": 230,
+    "source_cluster_size": 25,
+    "tickets": [
+      "modifying information on standard account",
+      "changing details on standard account",
+      "modifying info on standard account",
+      "change information on standard account",
+      "change details on standard account",
+      "modify information on standard account",
+      "change info on standard account",
+      "edit details on standard account",
+      "editdata on standard account",
+      "editing information on standard account"
+    ],
+    "dataset_row_indices": [
+      14134,
+      14213,
+      14647,
+      13921,
+      14000,
+      14738,
+      14333,
+      14279,
+      13917,
+      14455
+    ]
+  },
+  {
+    "cluster_id": "N089",
+    "source_cluster_id": 231,
+    "source_cluster_size": 11,
+    "tickets": [
+      "how do i create a premium account",
+      "I don't know how to create a premium account",
+      "want assistance to create a different damn premium account",
+      "how do I create a premium account?",
+      "what do i have to do to createa premium account",
+      "can you help me create a premium account?",
+      "i dont know what i need to do to create a premium account",
+      "help me to create a premium account",
+      "creating premium account",
+      "i need assistance to create a premium account"
+    ],
+    "dataset_row_indices": [
+      10504,
+      10706,
+      10269,
+      10060,
+      10358,
+      9957,
+      10453,
+      10143,
+      10160,
+      10236
+    ]
+  },
+  {
+    "cluster_id": "N090",
+    "source_cluster_id": 235,
+    "source_cluster_size": 23,
+    "tickets": [
+      "help talking  with a live agent",
+      "need help talking to a live agent",
+      "can you help me speaking with a live agent?",
+      "help me speaking to a live agent",
+      "talking to live agent",
+      "could you help me speaking to a live agent?",
+      "speak to live agent",
+      "help to contacvt a live agent",
+      "I want help to talk to a live agent",
+      "can yaa help me talking with a live agent"
+    ],
+    "dataset_row_indices": [
+      9659,
+      9337,
+      9634,
+      9391,
+      9810,
+      9675,
+      9241,
+      9485,
+      8947,
+      9149
+    ]
+  },
+  {
+    "cluster_id": "N091",
+    "source_cluster_id": 236,
+    "source_cluster_size": 22,
+    "tickets": [
+      "i do not know what i have to do to speak with a live agent",
+      "I have tl talk to a live agent",
+      "I do not know what I have to do to talk wiyh a live agent",
+      "I have got to talk with a live agent",
+      "i  dont know what i need to do to speak with a live agent",
+      "I don't know what I need to do to talk with a live agent",
+      "I try to talk to a live agent",
+      "what do I have to do to speak to a live agent?",
+      "want hep to speak with a live agent",
+      "I do not know what to do to speak with an live agent"
+    ],
+    "dataset_row_indices": [
+      9075,
+      9551,
+      9693,
+      9282,
+      9525,
+      9039,
+      9571,
+      9294,
+      9789,
+      9073
+    ]
+  },
+  {
+    "cluster_id": "N092",
+    "source_cluster_id": 239,
+    "source_cluster_size": 17,
+    "tickets": [
+      "I want to speak with damn customer support, help me",
+      "I need to speak with customer support, help me",
+      "I am trying to speak to fucking customer support",
+      "i have got to talk with customer service i need assistance",
+      "I try to talk to damn customer support",
+      "I have to speak with customer support",
+      "I have to talk to customer support, I need help",
+      "I have got to contact customer assistance, I need help",
+      "I have got to talk with customer support, I need assistance",
+      "i hae to talk to customer support i need help"
+    ],
+    "dataset_row_indices": [
+      8277,
+      8337,
+      8273,
+      8111,
+      8027,
+      8718,
+      8327,
+      7954,
+      8254,
+      7940
+    ]
+  },
+  {
+    "cluster_id": "N093",
+    "source_cluster_id": 240,
+    "source_cluster_size": 11,
+    "tickets": [
+      "i have to use the premium account how todo it",
+      "help me to use the premium account",
+      "I need assistance to use the premium account",
+      "need to use the premium account",
+      "I want assistance to use the premium account",
+      "how do I use the premium account?",
+      "use premium account",
+      "open a premium acocunt",
+      "i want help to use the fucking premium account",
+      "using premium account"
+    ],
+    "dataset_row_indices": [
+      24762,
+      24674,
+      24378,
+      24222,
+      24469,
+      24192,
+      24140,
+      10898,
+      24669,
+      24050
+    ]
+  },
+  {
+    "cluster_id": "N094",
+    "source_cluster_id": 243,
+    "source_cluster_size": 53,
+    "tickets": [
+      "need to modify the user details how can i do it",
+      "need help to modify my user information",
+      "I need assistance changing the user information",
+      "how to edit some of the details on my user account",
+      "can you help me to modify my user information?",
+      "need to change the info included on my user",
+      "I want help to modify my user details",
+      "I would like to edit some of my user details, I need help",
+      "want assistance modifying the goddamn user info",
+      "wanna change the user information can uhelp me"
+    ],
+    "dataset_row_indices": [
+      14692,
+      14044,
+      14050,
+      14762,
+      14048,
+      14518,
+      14533,
+      13977,
+      14314,
+      14605
+    ]
+  },
+  {
+    "cluster_id": "N095",
+    "source_cluster_id": 244,
+    "source_cluster_size": 32,
+    "tickets": [
+      "i want help speaking to someone",
+      "helpme speaking with somebody",
+      "can ya help me speaking to someone",
+      "I need help speaking to a person",
+      "want help speaking with somebody",
+      "want help to speak with an person",
+      "i want help speaking to somebody",
+      "I need help speaking to somebody",
+      "i need help speaking with a person",
+      "can ya help me speaking to a person"
+    ],
+    "dataset_row_indices": [
+      9882,
+      9310,
+      9716,
+      9832,
+      9216,
+      9453,
+      9524,
+      9150,
+      9083,
+      9091
+    ]
+  },
+  {
+    "cluster_id": "N096",
+    "source_cluster_id": 245,
+    "source_cluster_size": 12,
+    "tickets": [
+      "I have to speak with customer assistance, how do I do it?",
+      "I need to speak to customer assistance, how can I do it?",
+      "I don't know what to do to speak with customer assistance",
+      "I have to speak with customer assistance, how to do it?",
+      "what do I need to do to talk to customer assistance?",
+      "I have to speak to customer assistance, how to do it?",
+      "i dont know what to do to talk with customer assistance",
+      "I don't know how I can talk with customer assistance",
+      "how can I speak to customer assistance?",
+      "i dont know what to do to talk with customre assistance"
+    ],
+    "dataset_row_indices": [
+      8155,
+      8025,
+      8309,
+      8776,
+      8245,
+      8774,
+      8602,
+      8873,
+      8692,
+      8730
+    ]
+  },
+  {
+    "cluster_id": "N097",
+    "source_cluster_id": 248,
+    "source_cluster_size": 18,
+    "tickets": [
+      "I don't know what to do to contact customer assistance",
+      "I need to contact customer assistance, how to do it?",
+      "I don't know how to contact customer assistance",
+      "need to get in touch with customer assistance how to do it",
+      "I don't know how to get in touch with customer assistance",
+      "i dont know how i can contact customer assistance",
+      "how can i call customer assistance",
+      "I need to call customer assistance, how could I do it?",
+      "I don't know how I can contact customer assistance",
+      "I do not know how to get in touch with customer assistance"
+    ],
+    "dataset_row_indices": [
+      8705,
+      8842,
+      8080,
+      8300,
+      8912,
+      8461,
+      8032,
+      8413,
+      8690,
+      8574
+    ]
+  },
+  {
+    "cluster_id": "N098",
+    "source_cluster_id": 249,
+    "source_cluster_size": 12,
+    "tickets": [
+      "i try to talk with a person",
+      "I have to speak with somebody",
+      "I have got to speak to a fucking person",
+      "I have to talk with a person",
+      "i have got to talk to a person",
+      "I have got to speak to a person",
+      "i try to talk to a perrson",
+      "I try to speak with someone",
+      "I am trying to speak to somebody",
+      "I try to speak to a person"
+    ],
+    "dataset_row_indices": [
+      9123,
+      9201,
+      9735,
+      9633,
+      9685,
+      9691,
+      9262,
+      9179,
+      8996,
+      9363
+    ]
+  },
+  {
+    "cluster_id": "N099",
+    "source_cluster_id": 250,
+    "source_cluster_size": 14,
+    "tickets": [
+      "i do not know how to speak with a person",
+      "i do not know how to speak with someone",
+      "how to speak with somebody",
+      "I do not know how to speak to somebody",
+      "I don't know how I can speak with a person",
+      "i do not know how to speak with an opeator",
+      "how can i talk with an opertaor",
+      "how do I speak to someone?",
+      "i do not know how i could speak to a damn person",
+      "i dont know how i can speak to someone"
+    ],
+    "dataset_row_indices": [
+      9231,
+      9096,
+      8930,
+      9303,
+      9690,
+      9614,
+      9308,
+      9828,
+      9854,
+      9866
+    ]
+  },
+  {
+    "cluster_id": "N100",
+    "source_cluster_id": 251,
+    "source_cluster_size": 27,
+    "tickets": [
+      "what do i need to do to get in touch with customer support",
+      "how could I get in touch with customer support?",
+      "I do not know how I could get in touch with customer support",
+      "I don't know how to get in touch with customer support",
+      "how can i contact customer support",
+      "help getting in touch with customer support",
+      "how do I get in touch with customer support?",
+      "iw it possible to get in touch with customer support",
+      "help to get in touch with customer support",
+      "I need to get in touch with customer support"
+    ],
+    "dataset_row_indices": [
+      8239,
+      7930,
+      8809,
+      8706,
+      8271,
+      8161,
+      8120,
+      7980,
+      8629,
+      8404
+    ]
+  }
+]

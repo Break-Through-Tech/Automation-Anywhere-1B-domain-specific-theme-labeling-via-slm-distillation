@@ -1,0 +1,74 @@
+{
+  "verified_before_resume": [
+    {
+      "variant": "unsloth_baseline",
+      "batch_size": 1,
+      "saved_outputs": 500,
+      "remaining": 0
+    },
+    {
+      "variant": "unsloth_baseline",
+      "batch_size": 2,
+      "saved_outputs": 500,
+      "remaining": 0
+    },
+    {
+      "variant": "unsloth_baseline",
+      "batch_size": 4,
+      "saved_outputs": 500,
+      "remaining": 0
+    },
+    {
+      "variant": "unsloth_baseline",
+      "batch_size": 8,
+      "saved_outputs": 500,
+      "remaining": 0
+    },
+    {
+      "variant": "unsloth_baseline",
+      "batch_size": 16,
+      "saved_outputs": 500,
+      "remaining": 0
+    },
+    {
+      "variant": "unsloth_finetuned",
+      "batch_size": 1,
+      "saved_outputs": 0,
+      "remaining": 500
+    },
+    {
+      "variant": "unsloth_finetuned",
+      "batch_size": 2,
+      "saved_outputs": 0,
+      "remaining": 500
+    },
+    {
+      "variant": "unsloth_finetuned",
+      "batch_size": 4,
+      "saved_outputs": 464,
+      "remaining": 36
+    },
+    {
+      "variant": "unsloth_finetuned",
+      "batch_size": 8,
+      "saved_outputs": 500,
+      "remaining": 0
+    },
+    {
+      "variant": "unsloth_finetuned",
+      "batch_size": 16,
+      "saved_outputs": 500,
+      "remaining": 0
+    }
+  ],
+  "completed_student_rows_preserved": 3964,
+  "student_rows_pending_at_resume": 1036,
+  "teacher_rows_preserved": 500,
+  "interrupted_finetuned_b4_checkpoint_sha256": "3ff26298f302f17ab25fe5ff07a3347a2f1ef46fdd9b812028f801e4e46e849f",
+  "timing_note": "One measured round. Original measurements were preserved across a Colab runtime interruption. Fine-tuned batch 4 combines 464 original-session outputs and 36 resumed outputs; fine-tuned batches 2 and 1 run in the resumed session. Both sessions report the same pinned packages and T4 hardware type.",
+  "final_student_records": 5000,
+  "all_ten_configurations_complete": true,
+  "all464_original_b4_rows_unchanged": true,
+  "duplicate_input_rows_within_configuration": 0,
+  "empty_or_truncated_student_outputs": 0
+}

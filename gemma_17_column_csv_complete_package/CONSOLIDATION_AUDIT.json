@@ -1,0 +1,34 @@
+{
+  "status": "complete_records_ready_for_csv_export",
+  "records": 5500,
+  "columns": 17,
+  "distinct_clusters": 100,
+  "prompt_ids": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+  ],
+  "serving_configurations": 11,
+  "one_measured_round": true,
+  "inference_rerun": true,
+  "training_performed": false,
+  "merged_adapter_used": false,
+  "adapter_sha256": "22ab0b9679e49b9b019cd16ca8eddd3f6d673d77e4726ae1cd75d7c5a4f47829",
+  "base_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "gpu_cost_basis_usd_per_hour": 0.526,
+  "useful_gpu_utilization_assumed": 1,
+  "teacher_input_usd_per_million": 1,
+  "teacher_output_usd_per_million": 5,
+  "latency_definition": "whole measured batch service time / actual batch size; includes tokenization, GPU transfer, generation, decoding; excludes load and warmup",
+  "batch_size_column": "actual size; nominal requested size and partial-batch identity in row_provenance.json",
+  "reference_metric_definition": "same cluster and prompt teacher output; teacher self-comparison is not an independent quality score",
+  "judge_dimensions": [
+    "faithfulness",
+    "relevance",
+    "specificity"
+  ],
+  "model_owner_definition": "experiment owner: Ancheng Li",
+  "source_workload_sha256": "c0bb1272c855a1148532ae67e909af3e3bcf72a7382c43a0fa7e5ae1680f730b"
+}

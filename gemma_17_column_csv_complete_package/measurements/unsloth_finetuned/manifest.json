@@ -1,0 +1,37 @@
+{
+  "variant": "unsloth_finetuned",
+  "gpu": "Tesla T4",
+  "base": "google/gemma-3-4b-it",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "dtype_requested": "torch.float16",
+  "source_adapter_sha256": "22ab0b9679e49b9b019cd16ca8eddd3f6d673d77e4726ae1cd75d7c5a4f47829",
+  "rounds": 1,
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "4.57.6",
+    "peft": "0.21.2",
+    "bitsandbytes": "0.50.2",
+    "unsloth": "2026.10.7",
+    "unsloth_zoo": "2026.10.7"
+  },
+  "merged_into_nf4": false,
+  "training_performed": false,
+  "bnb_compute_dtypes": [
+    "torch.float16"
+  ],
+  "verified_adapter_tensors": 638,
+  "load_s": 120.04885724699989,
+  "batch_sizes": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "padding_side": "left",
+  "evaluation_inputs_sha256": "c0bb1272c855a1148532ae67e909af3e3bcf72a7382c43a0fa7e5ae1680f730b",
+  "serving_config_sha256": "37def8b089293912397159458fd6403633ae29453313f771e5a0b412856fd9b7",
+  "status": "completed",
+  "failures": {},
+  "source_adapter_preserved": true
+}

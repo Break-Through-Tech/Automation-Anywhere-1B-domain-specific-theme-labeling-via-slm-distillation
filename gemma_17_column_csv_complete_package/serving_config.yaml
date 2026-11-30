@@ -1,0 +1,39 @@
+{
+  "prompts": {
+    "system": "You are an expert at analyzing IT, HR, and customer experience support tickets. Your task is to generate a concise, descriptive label for a cluster of support tickets. The label should capture the dominant theme, be specific enough to distinguish this cluster from others, and be 5-15 words long. Return only the label \u2014 no explanation, no punctuation at the end, no quotes.\n",
+    "include_domain_in_prompt": false,
+    "P1": "Generate a concise label (5-15 words) for this cluster of support tickets.\n\n{tickets}",
+    "P2": "What is the primary issue described in these support tickets? Answer in one short phrase.\n\n{tickets}",
+    "P3": "Name this cluster as it would appear as a category in an IT support knowledge base.\n\n{tickets}",
+    "P4": "Describe the common theme unifying these support tickets in 5-15 words.\n\n{tickets}",
+    "P5": "Generate a label for this cluster that would help a chatbot route similar requests correctly.\n\n{tickets}"
+  },
+  "dataset": {
+    "name": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "domain": "IT",
+    "it_categories": [
+      "ACCOUNT",
+      "TECHNICAL_SUPPORT",
+      "DELIVERY",
+      "CONTACT"
+    ],
+    "n_samples": "all unused eligible tickets for evaluation clustering",
+    "text_column": "instruction",
+    "label_column": "category"
+  },
+  "student_slm": {
+    "model_id": "google/gemma-3-4b-it",
+    "max_seq_length": 2048
+  },
+  "top_k": 10,
+  "teacher_llm": {
+    "provider": "anthropic",
+    "model": "claude-haiku-4-5",
+    "temperature": 0.3,
+    "max_tokens": 60,
+    "sleep_between_calls": 1.0,
+    "max_retries": 5,
+    "retry_wait_min": 2,
+    "retry_wait_max": 60
+  }
+}

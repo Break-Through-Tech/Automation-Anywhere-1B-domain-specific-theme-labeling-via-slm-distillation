@@ -1,0 +1,34 @@
+{
+  "dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+  "dataset_revision": "430d1a89bd93bd1fa23c16f29dd53e73f0087443",
+  "dataset_rows": 26872,
+  "excluded_original_ticket_texts": 1833,
+  "original_labeled_sha256": "d75e583ea86a288ac088156b723e0f75058d4d91695447400273956c6e18f6a4",
+  "eligible_unused_unique_tickets": 7136,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "umap": {
+    "n_neighbors": 15,
+    "n_components": 5,
+    "min_dist": 0,
+    "metric": "cosine",
+    "random_state": 42
+  },
+  "hdbscan": {
+    "min_cluster_size": 10,
+    "min_samples": 5,
+    "metric": "euclidean",
+    "cluster_selection_method": "eom"
+  },
+  "all_nonnoise_clusters": 255,
+  "qualifying_clusters": 255,
+  "noise_tickets": 419,
+  "selection_seed": 20261028,
+  "requested_clusters": 100,
+  "tickets_per_cluster": 10,
+  "overlap_definition": "NFKC + casefold + whitespace normalization; no claim of template/semantic independence",
+  "selected_clusters": 100,
+  "selected_unique_tickets": 1000,
+  "original_ticket_overlap": 0,
+  "workload_sha256": "c0bb1272c855a1148532ae67e909af3e3bcf72a7382c43a0fa7e5ae1680f730b"
+}
