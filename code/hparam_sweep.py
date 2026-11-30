@@ -130,6 +130,7 @@ def build_run_config(base_cfg: dict, sweep: dict, overrides: dict, run_idx: int,
 
 def run_one(cfg: dict, cfg_path: Path, log_path: Path, device_mode: str | None,
             code_dir: Path) -> int:
+    cfg_path.parent.mkdir(parents=True, exist_ok=True)   # sweeps/<name>/configs/
     cfg_path.write_text(yaml.safe_dump(cfg, sort_keys=False), encoding="utf-8")
     cmd = [sys.executable, "main.py", "--phase", "1", "--config", str(cfg_path)]
     if device_mode:
