@@ -1,0 +1,7 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "max_tokens": 300,
+  "temperature": "omitted (unsupported by current Anthropic API)",
+  "judge_system_sha256": "cd704d97904b3469900fbca59693937dc1700de13b295825719aa8dfd490cbcf",
+  "anthropic_sdk_version": "2.10.0"
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "Qwen/Qwen3-8B",
+  "model_revision_at_start": "b968826d9c46dd6066d109eabc6255188de91218",
+  "source_run": "/content/drive/MyDrive/slm-distillation/experiments/qwen3_n2000_completion_latest_v1",
+  "checkpoint": "checkpoint-40",
+  "adapter_dir": "/content/drive/MyDrive/slm-distillation/experiments/qwen3_n2000_completion_latest_v1/model/checkpoints/checkpoint-40",
+  "adapter_sha256": "3fca82626a176edcd3589148037d9c49fbc330d857a8a9cef43d1c3b327fd69d",
+  "workload_sha256": "c0bb1272c855a1148532ae67e909af3e3bcf72a7382c43a0fa7e5ae1680f730b",
+  "batch_sizes": [
+    16,
+    8,
+    4,
+    2,
+    1
+  ],
+  "shuffle_seed": 101,
+  "max_new_tokens": 60,
+  "max_prompt_tokens": 2048,
+  "reasoning_mode": "Qwen3 enable_thinking=False",
+  "quantization": "4-bit NF4 / FP16 via Unsloth",
+  "decode_cuda_graphs": false,
+  "judge_system_sha256": "cd704d97904b3469900fbca59693937dc1700de13b295825719aa8dfd490cbcf"
+}
